@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>学部学科まとめ</title>
+    </head>
+    <body>
+        <header>
+            <h1>帝京平成大学</h1>
+            <h2>中野キャンパス</h2>
+        </header>
+
+        <main>
+            <section>
+                <h3>学部・学科一覧</h3>
+                <ul>
+                    <li>薬学部</li>
+                    <li>人文社会学部
+                        <ul>
+                            <li>経営学科</li>
+                            <li>観光経営学科</li>
+                            <li>ヒューマンケア学科</li>
+                        </ul>
+                    </li>
+                    <li>教育学部
+                        <ul>
+                            <li>鍼灸コース</li>
+                            <li>トレーナーコース</li>
+                        </ul>
+                    </li>
+                    <li>看護学科</li>
+                    <li>健康栄養学科</li>
+                    <li>心理学科</li>
+                    <li>言語聴覚学科</li>
+                    <li>作業療法学科</li>
+                    <li>理学療法学科</li>
+                    <li>医療科学科
+                        <ul>
+                            <li>救急救命士コース</li>
+                            <li>臨床工学コース</li>
+                            <li>スポーツサイエンスコース</li>
+                        </ul>
+                    </li>
+                    <li>デジタル競争学科</li>
+                    <li>アスリートコース</li>
+                    <li>動物医療コース</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>まとめ</h3>
+                <p>帝京平成大学では、医療・健康・経営・教育など幅広い分野を学べる多様な学部・学科が用意されています。</p>
+            </section>
+        </main>
+    </body>
+</html>

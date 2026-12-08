@@ -1,0 +1,43 @@
+body {
+  background-color: skyblue;
+}
+
+
+header {
+     background-color: steelblue;
+     color: white;
+     text-align: center;
+     padding: 20px;
+}
+
+main {
+    width: 80%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: yellow;
+    border: 2px solid skyblue;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+article {
+    background-color: rgb(236, 131, 146);
+     border: 2px solid steelblue;
+     padding: 20px;
+}
+
+h2 {
+  position: relative;
+  padding: 0.1em 0.5em;
+  background: linear-gradient(to right, rgb(255, 186, 115), transparent);
+  color: #545454;
+}
+h3 {
+  position: relative;
+  padding: 0.1em 0.5em;
+  background: linear-gradient(to right, rgb(255, 186, 115), transparent);
+  color: #545454;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="UTF-8">
+    <title>ポケモン</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>リザードン </h1>
+    <h2>ブラッキー</h2>
+    <h3>ゲッコウガー</h3>
+    <h4>ゲンガー</h4>
+    <h5>ルカリオ</h5>
+    <h6>ジラーチ</h6>
+    <h7>ゴウカザル</h7>
+    <h8>ワルビアル</h8>
+    <h9>カイリュー</h9>
+    <h10>デカヌチャン</h10>
+    <h11>サンダース</h11>
+    <h12>バクフーン</h12>
+    <h13>ミミッキュ</h13>
+    <h14>ヌケニン</h14>
+    <h15>カビゴン</h15>
+</body>
+</html>

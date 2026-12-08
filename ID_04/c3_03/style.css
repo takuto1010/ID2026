@@ -1,0 +1,10 @@
+@charset "UFT-8";
+body{
+    background-color: #fffeee;
+}
+h1{
+    counter-reset: #0bd;
+}
+p{
+    font-size: 20px;
+}

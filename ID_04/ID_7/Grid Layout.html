@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Grid Layout</title>
+    <style>
+        .grid-container 
+        {
+            box-sizing: border-box;
+        }
+
+        .container {
+            display: grid;
+            width: 650px;
+            grid-template-columns: 120px 1fr 120px;
+            grid-template-rows: 120px 120px 205px 115px;
+            grid-template-areas:
+                "header header header"
+                "nav main ad"
+                "nav main side"
+                "footer footer footer";
+            height: 100vh;
+        }
+
+        .item{
+            padding: 12px;
+            font-size: 20px;
+        }
+
+
+        /* 各エリアの割り当て */
+        .header { 
+            grid-area: header; 
+            background-color:  red;
+            font-size: 36px;
+            font-weight: bold;
+            border-radius: 12px 12px 0px 0px;
+
+         }
+        .nav    {
+            grid-area: nav;
+            background-color: blue; 
+        }
+        .main   {
+            grid-area: main;
+            background-color: green;
+            display: flex;
+            gap: 8px; 
+        }
+        .article {
+            background-color: #ffffff;
+            flex: 1;
+            padding: 8px;
+            font-size: 16px;
+        }
+        .ad    {
+            grid-area: ad;
+            background-color: #5d6d7e; 
+        }
+        .side   {
+            grid-area: side;
+            background-color: #bb8fce; 
+        }
+        .footer {
+            grid-area: footer;
+            background-color: #7f8c8d;
+            border-radius: 0px 0px 12px 12px;
+         }
+     </style>
+</head>
+<body>
+
+    <div class="grid-container">
+        <div class="header">タイトル</div>
+        <div class="nav">ナビ</div>
+        <div class="main">
+            <div class="article">記事</div>
+            <div class="article">記事</div>
+            <div class="article">記事</div>
+        </div>
+        <div class="ads">広告</div>
+        <div class="side">サイド</div>
+        <div class="footer">フッター</div>
+    </div>
+
+</body>
+</html>
